@@ -1,0 +1,17 @@
+{
+  "name": "uxd-ux-microcopy-error-messages",
+  "displayName": "Writing Clear, Actionable UI Microcopy, Labels, and Error Messages (Viết Microcopy giao diện, nhãn nút và thông báo lỗi rõ ràng, dễ hành động)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-ux-microcopy-error-messages",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Clear, Actionable UI Microcopy, Labels, and Error Messages | Viết Microcopy giao diện, nhãn nút và thông báo lỗi rõ ràng, dễ hành động - Soạn thảo văn bản giao diện ngắn gọn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-ux-microcopy-error-messages (Viết Microcopy giao diện, nhãn nút và thông báo lỗi rõ ràng, dễ hành động) to my current task",
+    "Validate inputs and checklist for uxd-ux-microcopy-error-messages"
+  ]
+}
